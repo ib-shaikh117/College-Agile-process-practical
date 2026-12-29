@@ -16,3 +16,9 @@ DB for SQLite,
 
 ## Modules 
 psycopg, flask, Werkzueng security
+
+## Login Features
+Password Hashing, Username Validation, Password Validations, Password Checking, Unique Checking.
+
+## Redirects 
+Register - Login, Login -  Dashboard, Dashboard - Main Page 
